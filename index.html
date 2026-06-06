@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUDITOR ESTRATÉGICO DE MODELOS DE NEGOCIO 2040 LITE</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Herramienta académica local</p>
+        <h1>AUDITOR ESTRATÉGICO DE MODELOS DE NEGOCIO 2040 LITE</h1>
+      </div>
+      <div class="score-pill" id="header-score">Sin auditoría</div>
+    </header>
+
+    <nav class="progress-card" aria-label="Progreso de auditoría">
+      <div class="progress-meta">
+        <span id="progress-label">Pantalla 1 de 6</span>
+        <span id="progress-percent">17%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <ol class="step-list" id="step-list">
+        <li class="active">Bienvenida</li>
+        <li>Carga</li>
+        <li>Factores</li>
+        <li>Auditoría</li>
+        <li>Comité</li>
+        <li>Informe</li>
+      </ol>
+    </nav>
+
+    <main>
+      <section class="screen active" id="screen-welcome" data-title="Bienvenida">
+        <div class="hero-grid">
+          <div class="panel intro-panel">
+            <p class="section-kicker">Evaluación formativa</p>
+            <h2>Audita la coherencia estratégica de un modelo de negocio orientado a 2040.</h2>
+            <p>Esta versión Lite analiza el texto del estudiante en el navegador, sin servidores, APIs ni bases de datos. El dictamen se basa en reglas heurísticas locales y evidencia textual.</p>
+            <div class="callout success">
+              <strong>Privacidad:</strong> el contenido no sale de este archivo HTML.
+            </div>
+          </div>
+          <div class="panel compact-panel">
+            <h3>Flujo de trabajo</h3>
+            <ul class="clean-list">
+              <li>Captura del caso.</li>
+              <li>Verificación de factores mínimos.</li>
+              <li>Hallazgos con fragmentos del texto.</li>
+              <li>Preguntas contextualizadas para comité.</li>
+              <li>Informe final con calificación y evidencia Canvas.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="primary" data-next>Iniciar auditoría</button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-input" data-title="Carga de modelo de negocio">
+        <div class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Pantalla 2</p>
+              <h2>Carga de modelo de negocio</h2>
+            </div>
+            <span class="hint">Mínimo recomendado: 900 caracteres</span>
+          </div>
+          <label for="business-text">Texto del estudiante</label>
+          <textarea id="business-text" placeholder="Pega aquí la descripción del modelo de negocio: situación observada, problema, necesidad humana, tendencias 2040, oportunidad, propuesta de valor, segmentos, canales, ingresos, recursos, actividades, socios y costos."></textarea>
+          <div class="input-meta">
+            <span id="char-count">0 caracteres</span>
+            <span id="input-status">Esperando contenido</span>
+          </div>
+          <div class="callout warning" id="input-warning">
+            La auditoría funcionará con textos breves, pero el dictamen será más sólido si el caso incluye evidencia para cada bloque del modelo.
+          </div>
+        </div>
+        <div class="actions">
+          <button class="secondary" data-prev>Volver</button>
+          <button class="primary" id="analyze-button">Analizar texto</button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-factors" data-title="Verificación de factores mínimos">
+        <div class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Pantalla 3</p>
+              <h2>Verificación de factores mínimos</h2>
+            </div>
+            <span class="hint" id="factor-summary">Sin análisis</span>
+          </div>
+          <div class="factor-grid" id="factor-grid"></div>
+        </div>
+        <div class="actions">
+          <button class="secondary" data-prev>Volver</button>
+          <button class="primary" data-next>Continuar auditoría</button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-audit" data-title="Auditoría estratégica">
+        <div class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Pantalla 4</p>
+              <h2>Auditoría estratégica</h2>
+            </div>
+            <span class="hint">Hallazgos con evidencia textual</span>
+          </div>
+          <div class="audit-list" id="audit-list"></div>
+        </div>
+        <div class="actions">
+          <button class="secondary" data-prev>Volver</button>
+          <button class="primary" data-next>Preparar defensa</button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-defense" data-title="Defensa ante comité">
+        <div class="panel">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Pantalla 5</p>
+              <h2>Defensa ante comité</h2>
+            </div>
+            <span class="hint">Preguntas no genéricas</span>
+          </div>
+          <div class="question-list" id="question-list"></div>
+        </div>
+        <div class="actions">
+          <button class="secondary" data-prev>Volver</button>
+          <button class="primary" data-next>Ver informe final</button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-report" data-title="Informe final">
+        <div class="report-hero">
+          <div>
+            <p class="section-kicker">Pantalla 6</p>
+            <h2>Informe final</h2>
+            <p id="report-verdict">Ejecuta el análisis para generar el dictamen.</p>
+          </div>
+          <div class="grade-box">
+            <span id="final-score">0</span>
+            <small id="final-level">Sin nivel</small>
+          </div>
+        </div>
+        <div class="report-grid">
+          <article class="panel report-card">
+            <h3>Fortalezas</h3>
+            <ul id="strengths-list"></ul>
+          </article>
+          <article class="panel report-card">
+            <h3>Debilidades</h3>
+            <ul id="weaknesses-list"></ul>
+          </article>
+          <article class="panel report-card">
+            <h3>Riesgos</h3>
+            <ul id="risks-list"></ul>
+          </article>
+          <article class="panel report-card">
+            <h3>Supuestos no validados</h3>
+            <ul id="assumptions-list"></ul>
+          </article>
+          <article class="panel report-card">
+            <h3>Recomendaciones</h3>
+            <ul id="recommendations-list"></ul>
+          </article>
+          <article class="panel report-card">
+            <h3>Evidencia para Canvas</h3>
+            <div class="canvas-evidence" id="canvas-evidence"></div>
+          </article>
+        </div>
+        <div class="actions">
+          <button class="secondary" data-prev>Volver</button>
+          <button class="secondary" id="restart-button">Nueva auditoría</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
