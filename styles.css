@@ -299,6 +299,14 @@ button.secondary:hover {
   background: var(--blue-soft);
 }
 
+button:disabled,
+button:disabled:hover {
+  color: #8a97a5;
+  background: #e8edf3;
+  border-color: var(--gray-300);
+  cursor: not-allowed;
+}
+
 .factor-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -393,6 +401,70 @@ button.secondary:hover {
   margin-bottom: 0;
 }
 
+.question-item {
+  background: #fbfdff;
+}
+
+.question-item textarea {
+  min-height: 170px;
+  margin-top: 14px;
+}
+
+.answer-footer,
+.rubric-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.answer-footer {
+  justify-content: space-between;
+  margin-top: 10px;
+  color: var(--gray-700);
+  font-size: 0.9rem;
+}
+
+.answer-state {
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.answer-state.valid {
+  color: #14543a;
+  background: var(--green-soft);
+}
+
+.answer-state.invalid {
+  color: #8f1f1f;
+  background: var(--red-soft);
+}
+
+.validation-message {
+  width: 100%;
+  color: var(--red);
+  font-weight: 700;
+}
+
+.validation-message.valid {
+  color: var(--green);
+}
+
+.audit-block {
+  display: grid;
+  gap: 10px;
+}
+
+.audit-block p {
+  margin: 0;
+}
+
+.audit-label {
+  color: var(--navy);
+  font-weight: 800;
+}
+
 .report-hero {
   display: flex;
   align-items: center;
@@ -434,6 +506,43 @@ button.secondary:hover {
 
 .report-card h3 {
   margin-bottom: 12px;
+}
+
+.wide-card {
+  grid-column: 1 / -1;
+}
+
+.defense-evaluation {
+  display: grid;
+  gap: 14px;
+}
+
+.evaluation-item {
+  padding: 16px;
+  background: var(--gray-100);
+  border: 1px solid var(--gray-300);
+  border-radius: 8px;
+}
+
+.evaluation-item header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.evaluation-item p {
+  margin-bottom: 8px;
+}
+
+.rubric-pill {
+  padding: 5px 8px;
+  color: var(--navy);
+  background: var(--blue-soft);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
 }
 
 .canvas-row strong {

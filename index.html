@@ -133,7 +133,7 @@
         </div>
         <div class="actions">
           <button class="secondary" data-prev>Volver</button>
-          <button class="primary" data-next>Ver informe final</button>
+          <button class="primary" id="final-report-button" data-next disabled>Ver informe final</button>
         </div>
       </section>
 
@@ -169,6 +169,10 @@
           <article class="panel report-card">
             <h3>Recomendaciones</h3>
             <ul id="recommendations-list"></ul>
+          </article>
+          <article class="panel report-card wide-card">
+            <h3>Evaluación de la defensa</h3>
+            <div class="defense-evaluation" id="defense-evaluation"></div>
           </article>
           <article class="panel report-card">
             <h3>Evidencia para Canvas</h3>
